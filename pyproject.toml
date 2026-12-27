@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pr-radar"
+name = "github-pr-radar"
 version = "0.1.0"
 description = "See all your open GitHub PRs in one place: approved, changes requested, stale, merged count"
 readme = "README.md"

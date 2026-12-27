@@ -16,10 +16,14 @@ GitHub's own list never tells you what needs your attention first.
 ## Install
 
 ```bash
-pip install pr-radar
+pipx install git+https://github.com/jenam977-dot/pr-radar.git
 # or, from a clone:
 pip install .
 ```
+
+PyPI release is prepared as `github-pr-radar` (the `pr-radar` name on
+PyPI belongs to an unrelated project) and pending first publish; the
+command stays `pr-radar` either way.
 
 ## Usage
 
