@@ -1,5 +1,8 @@
 # PR Radar
 
+[![CI](https://github.com/jenam977-dot/pr-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/jenam977-dot/pr-radar/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 See all your open GitHub pull requests in one place — which are **approved**
 and waiting on merge, which have **changes requested**, which have gone
 **stale**, and how many you have **merged** in total.
@@ -16,14 +19,12 @@ GitHub's own list never tells you what needs your attention first.
 ## Install
 
 ```bash
-pipx install git+https://github.com/jenam977-dot/pr-radar.git
-# or, from a clone:
-pip install .
+pip install github-pr-radar
+# or without a permanent install: pipx run github-pr-radar
 ```
 
-PyPI release is prepared as `github-pr-radar` (the `pr-radar` name on
-PyPI belongs to an unrelated project) and pending first publish; the
-command stays `pr-radar` either way.
+The PyPI package is `github-pr-radar` (the `pr-radar` name on PyPI
+belongs to an unrelated project); the command is `pr-radar`.
 
 ## Usage
 
@@ -74,6 +75,10 @@ never printed.
   health-check CLI for OpenAI-compatible LLM gateways.
 - [free-api-doctor](https://github.com/jenam977-dot/free-api-doctor) —
   check which of your free AI API providers actually work right now.
+
+## Contributing
+
+Issues and pull requests welcome. Good first contributions: a new check/rule with a test, a provider preset, or a docs fix. Run the test suite before opening a PR (see Develop above, where present).
 
 ## License
 
