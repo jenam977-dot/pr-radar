@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/jenam977-dot/pr-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/jenam977-dot/pr-radar/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/github-pr-radar.svg)](https://pypi.org/project/github-pr-radar/)
 
 See all your open GitHub pull requests in one place — which are **approved**
 and waiting on merge, which have **changes requested**, which have gone
